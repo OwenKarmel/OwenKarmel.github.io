@@ -6,6 +6,7 @@ a:visited { color: #551a8b; }
 a:hover { color: #cc0000; }
 .wrap { max-width: 900px; margin: 0 auto; padding: 36px 40px; }
 .portrait { float: right; width: 240px; height: auto; margin: 4px 0 16px 32px; border: 1px solid #000; }
+header { text-align: center; }
 header p { margin: 0; }
 .site-title { font-size: 40px; font-weight: bold; line-height: 1.2; }
 .site-title a { color: #000; text-decoration: none; }
