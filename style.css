@@ -22,7 +22,14 @@ img { max-width: 100%; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid #000; }
 figcaption { font-style: italic; font-size: 16px; margin-top: 4px; }
 footer { font-size: 16px; margin-bottom: 24px; }
+.fig-right { float: right; width: 46%; margin: 2px 0 10px 30px; }
+.fig-left { float: left; width: 46%; margin: 2px 30px 10px 0; }
+.fig-right img, .fig-left img { display: block; width: 100%; height: auto; border: 0; }
+.fig-note { overflow: hidden; }
+.clearboth { clear: both; }
+
 @media (max-width: 760px) {
   .wrap { padding: 20px; }
   .portrait { width: 52%; margin-left: 16px; }
+  .fig-right, .fig-left { float: none; width: 100%; margin: 0 0 14px; }
 }
